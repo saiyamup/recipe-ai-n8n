@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: recipe-ai-n8n
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: n8n start
